@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hoang Bui Minh Phong - Curriculum Vitae</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body {
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            background-color: #f8fafc;
+            color: #1e293b;
+        }
+        @media print {
+            .no-print {
+                display: none !important;
+            }
+            body {
+                background-color: #ffffff !important;
+                color: #000000 !important;
+            }
+            .print-card {
+                border: none !important;
+                box-shadow: none !important;
+                padding: 0 !important;
+            }
+            .page-break {
+                page-break-before: always;
+            }
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col antialiased">
+
+    <!-- Sticky Top Navigation Bar -->
+    <nav class="no-print sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200 py-3.5 px-4 sm:px-8 transition-all">
+        <div class="max-w-4xl mx-auto flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-center gap-2 font-semibold text-slate-800 text-sm sm:text-base">
+                <span>&#128104;&#8205;&#128188;</span> Hoang Bui Minh Phong
+            </div>
+            <div class="flex items-center gap-2 sm:gap-3 text-xs sm:text-sm">
+                <a href="#about" class="px-2.5 py-1 text-slate-600 hover:text-amber-700 transition-colors font-medium">About</a>
+                <a href="#competencies" class="px-2.5 py-1 text-slate-600 hover:text-amber-700 transition-colors font-medium">Skills</a>
+                <a href="#experience" class="px-2.5 py-1 text-slate-600 hover:text-amber-700 transition-colors font-medium">Experience</a>
+                <a href="#arts" class="px-2.5 py-1 text-slate-600 hover:text-amber-700 transition-colors font-medium">Arts</a>
+                <a href="#education" class="px-2.5 py-1 text-slate-600 hover:text-amber-700 transition-colors font-medium">Education</a>
+                <a href="#portfolio-drive" class="px-2.5 py-1 text-amber-700 hover:text-amber-800 font-semibold underline">Portfolio Links</a>
+                <button onclick="window.print()" class="ml-2 bg-amber-700 hover:bg-amber-800 text-white px-3 py-1.5 rounded-lg text-xs font-semibold shadow-sm transition-all flex items-center gap-1.5">
+                    <span>&#128400;</span> Save PDF / Print
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Container -->
+    <main class="flex-1 max-w-4xl w-full mx-auto p-4 sm:p-8 space-y-8 my-4">
+
+        <!-- HEADER / PERSONAL INFORMATION -->
+        <header id="about" class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200/80 shadow-sm print-card space-y-6">
+            <div class="border-b border-slate-100 pb-6 flex flex-col md:flex-row md:items-center justify-between gap-4">
+                <div class="overflow-hidden">
+                    <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-slate-900">Hoang Bui Minh Phong</h1>
+                    <p class="text-xs sm:text-sm md:text-base font-semibold text-amber-700 mt-1.5 tracking-tight whitespace-nowrap overflow-x-auto no-scrollbar">
+                        Life Coach | Embodiment & Movement Facilitator | Program & Project Manager
+                    </p>
+                    <p class="text-xs sm:text-sm text-slate-500 mt-1">Core Focus Areas: Relationships, Leadership & Community Development</p>
+                </div>
+                <div class="text-xs text-slate-500 bg-slate-50 p-3 rounded-xl border border-slate-100 self-start md:self-auto whitespace-nowrap">
+                    <p>DOB: December 31, 1992</p>
+                    <p>Location: Hanoi, Vietnam</p>
+                </div>
+            </div>
+
+            <!-- Contact Information Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs sm:text-sm">
+                <!-- Phone -->
+                <div class="flex items-center gap-2.5 text-slate-700 p-3 bg-slate-50 rounded-xl border border-slate-100">
+                    <span class="text-base flex-shrink-0">&#128222;</span>
+                    <a href="tel:+84983230448" class="hover:text-amber-700 font-medium whitespace-nowrap">(+84) 983 230 448</a>
+                </div>
+
+                <!-- Email -->
+                <div class="flex items-center gap-2.5 text-slate-700 p-3 bg-slate-50 rounded-xl border border-slate-100">
+                    <span class="text-base flex-shrink-0">&#128231;</span>
+                    <a href="mailto:phonghoangbuiminh3112@gmail.com" class="hover:text-amber-700 font-medium break-all sm:break-normal">phonghoangbuiminh3112@gmail.com</a>
+                </div>
+
+                <!-- Address -->
+                <div class="sm:col-span-2 flex items-center gap-2.5 text-slate-700 p-3 bg-slate-50 rounded-xl border border-slate-100">
+                    <span class="text-base flex-shrink-0">&#128205;</span>
+                    <span class="font-medium">79/6 Doi Nhan Street, Ba Dinh District, Hanoi, Vietnam</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- CORE COMPETENCIES -->
+        <section id="competencies" class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200/80 shadow-sm print-card space-y-4">
+            <h2 class="text-xl font-bold text-slate-900 flex items-center gap-2 border-b border-slate-100 pb-3">
+                <span class="text-amber-700">&#128736;</span> Core Competencies
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-sm">
+                <div class="p-3 bg-slate-50 rounded-xl border border-slate-100">
+                    <span class="font-bold text-slate-900 block mb-1">Life Coaching</span>
+                    <p class="text-slate-600">Family Dynamics, Relationships & Leadership Development</p>
+                </div>
+                <div class="p-3 bg-slate-50 rounded-xl border border-slate-100">
+                    <span class="font-bold text-slate-900 block mb-1">Program Design & Facilitation</span>
+                    <p class="text-slate-600">Workshops, Retreats, NVC & Embodiment Practices</p>
+                </div>
+                <div class="p-3 bg-slate-50 rounded-xl border border-slate-100">
+                    <span class="font-bold text-slate-900 block mb-1">Arts & Performance</span>
+                    <p class="text-slate-600">Contact Improvisation (CI), Embodiment Arts & Improv Theater</p>
+                </div>
+                <div class="p-3 bg-slate-50 rounded-xl border border-slate-100">
+                    <span class="font-bold text-slate-900 block mb-1">Project & Financial Management</span>
+                    <p class="text-slate-600">Commercial Planning, Budgeting & Stakeholder Management</p>
+                </div>
+                <div class="p-3 bg-slate-50 rounded-xl border border-slate-100 md:col-span-2">
+                    <span class="font-bold text-slate-900 block mb-1">Business Analytics</span>
+                    <p class="text-slate-600">Market Research, Quantitative Analytics (SQL, PowerBI, BigQuery, VBA)</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- WORK EXPERIENCE & KEY PROJECTS -->
+        <section id="experience" class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200/80 shadow-sm print-card space-y-6">
+            <h2 class="text-xl font-bold text-slate-900 flex items-center gap-2 border-b border-slate-100 pb-3">
+                <span class="text-amber-700">&#128188;</span> Work Experience & Key Projects
+            </h2>
+
+            <!-- Experience Item 1 -->
+            <div class="space-y-3 pb-6 border-b border-slate-100 last:border-0 last:pb-0">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+                    <h3 class="text-base font-bold text-slate-900">1. Co-Founder, Lead Coach & Facilitator</h3>
+                    <span class="text-xs font-semibold text-amber-800 bg-amber-50 border border-amber-200 px-2.5 py-0.5 rounded-full w-fit">04/2023 – Present | HCMC & Hanoi</span>
+                </div>
+                <p class="text-sm font-semibold text-slate-700">Toan Ven International</p>
+                
+                <ul class="list-disc list-outside ml-5 text-sm text-slate-600 space-y-2.5">
+                    <li>
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+                            <strong class="text-slate-800">1:1 Life Coaching & Program Facilitation:</strong>
+                            <a href="https://drive.google.com/drive/folders/1vYFiKMmBaYB8kDaqICHRhzF5QWti5NRO?usp=drive_link" target="_blank" rel="noopener noreferrer" class="no-print inline-flex items-center gap-1 text-xs font-semibold text-amber-700 hover:text-amber-800 bg-amber-50 hover:bg-amber-100 border border-amber-200 px-2.5 py-1 rounded-md transition-all whitespace-nowrap">
+                                <span>📷</span> View Pictures ↗
+                            </a>
+                        </div>
+                        Deliver 1:1 coaching specializing in Relationships & Leadership; guide clients to identify psychological barriers, unblock emotional stuckness, and cultivate healthy relational patterns. Logged <span class="font-bold text-amber-800 bg-amber-50 px-1 py-0.5 rounded">200+ coaching hours</span>; hold a <span class="font-bold text-slate-800">Certificate in Embodiment Coaching</span>. Design and facilitate transformative classes, workshops, and retreats aimed at enhancing mental well-being and healing relationships across families, couples, teams, and organizations.
+                    </li>
+                    <li>
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+                            <strong class="text-slate-800">Featured Youth Project (SRHR Education & Mentorship with BATIK International Vietnam):</strong>
+                            <a href="https://drive.google.com/drive/folders/19uiVtxGjiT9oYQVrk42Nb9x_MrpSkgs6?usp=drive_link" target="_blank" rel="noopener noreferrer" class="no-print inline-flex items-center gap-1 text-xs font-semibold text-amber-700 hover:text-amber-800 bg-amber-50 hover:bg-amber-100 border border-amber-200 px-2.5 py-1 rounded-md transition-all whitespace-nowrap">
+                                <span>📷</span> View Pictures ↗
+                            </a>
+                        </div>
+                        Designed and directly facilitated SRHR training workshops across <span class="font-bold text-slate-800">6 major universities in Hanoi</span>, creating safe, inclusive spaces to educate on relationship power dynamics and guide students in recognizing emotional and physical boundaries through embodiment activities. Served as mentor for student-led campus initiatives to raise SRHR awareness and foster youth leadership.
+                    </li>
+                    <li>
+                        <strong class="text-slate-800">Co-Founder & Business Operations Management:</strong> Overseeing financial planning, budgeting, and legal compliance. Manage overall business operations and end-to-end event organization for all programs, workshops, and retreats. Co-authored and facilitated the publication of the book <em class="text-slate-800">"Người Phụ Nữ Toàn Vẹn"</em> (2025, VN).
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Experience Item 2 -->
+            <div class="space-y-3 pb-6 border-b border-slate-100 last:border-0 last:pb-0">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+                    <div class="flex items-center gap-2 flex-wrap">
+                        <h3 class="text-base font-bold text-slate-900">2. Founder & Facilitator</h3>
+                        <a href="https://drive.google.com/drive/folders/19NDqjHSLQYr9H3FVE99upEJrvgoaCiGx?usp=drive_link" target="_blank" rel="noopener noreferrer" class="no-print inline-flex items-center gap-1 text-xs font-semibold text-amber-700 hover:text-amber-800 bg-amber-50 hover:bg-amber-100 border border-amber-200 px-2.5 py-1 rounded-md transition-all whitespace-nowrap">
+                            <span>📷</span> View Pictures ↗
+                        </a>
+                    </div>
+                    <span class="text-xs font-semibold text-amber-800 bg-amber-50 border border-amber-200 px-2.5 py-0.5 rounded-full w-fit">2025 – Present | Hanoi</span>
+                </div>
+                <p class="text-sm font-semibold text-slate-700">The Velvet House</p>
+                
+                <p class="text-sm text-slate-600">Founded a transformational community space for connection, reflection, and personal growth for gay and queer men (including undergraduate students and young adults) centered around three core pillars: <strong class="text-slate-800">Love & Intimacy, Leadership, and Art</strong>.</p>
+                
+                <ul class="list-disc list-outside ml-5 text-sm text-slate-600 space-y-1.5">
+                    <li><strong class="text-slate-800">Gay-thering Series:</strong> Safe and intimate gatherings for gay/queer men to share stories, leverage collective wisdom, and explore healthy relationship dynamics.</li>
+                    <li><strong class="text-slate-800">Open Boy’s Mic:</strong> Open-expression forums encouraging young queer men to articulate personal stories through music & singing.</li>
+                    <li>Moderator for Panel Discussion at VietPride Opening Reception, hosted by <strong class="text-slate-800">The British Consulate-General of Ho Chi Minh City</strong> in 2025.</li>
+                </ul>
+            </div>
+
+            <!-- Experience Item 3 -->
+            <div class="space-y-3 pb-6 border-b border-slate-100 last:border-0 last:pb-0">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+                    <h3 class="text-base font-bold text-slate-900">3. Commercial Planning Manager & Assistant Commercial Director</h3>
+                    <span class="text-xs font-semibold text-slate-700 bg-slate-100 border border-slate-200 px-2.5 py-0.5 rounded-full w-fit">12/2017 – 01/2022 | HCMC & Hanoi</span>
+                </div>
+                <p class="text-sm font-semibold text-slate-700">GHN Express (Giao Hang Nhanh)</p>
+                
+                <ul class="list-disc list-outside ml-5 text-sm text-slate-600 space-y-1.5">
+                    <li><strong class="text-slate-800">Leadership & Sales Management:</strong> Assisted the Commercial Director in managing a sales force of 40 staff; held primary accountability for regional revenue targets.</li>
+                    <li><strong class="text-slate-800">Pricing & Revenue Strategy:</strong> Formulated pricing systems and promotional strategies; elevated gross margin by 5% and secured 95% of target sales achievement in 2019 and 2020.</li>
+                    <li><strong class="text-slate-800">Process Optimization & Digitization:</strong> Led sales process digitization and sales funnel optimization; leveraged internal data analytics and in-depth interviews to capture new revenue opportunities.</li>
+                </ul>
+            </div>
+
+            <!-- Experience Item 4 -->
+            <div class="space-y-3">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+                    <h3 class="text-base font-bold text-slate-900">4. Transport Performance & Cost Manager</h3>
+                    <span class="text-xs font-semibold text-slate-700 bg-slate-100 border border-slate-200 px-2.5 py-0.5 rounded-full w-fit">12/2015 – 11/2017 | HCMC</span>
+                </div>
+                <p class="text-sm font-semibold text-slate-700">Lazada Vietnam</p>
+                
+                <ul class="list-disc list-outside ml-5 text-sm text-slate-600 space-y-1.5">
+                    <li><strong class="text-slate-800">Project & Cost Optimization:</strong> Managed cross-functional projects between internal teams and 3PL partners, reducing end-to-end order lead-time by 20% and total delivery costs by 5%.</li>
+                    <li><strong class="text-slate-800">Cross-Functional Operations:</strong> Forecasted monthly logistics demand and coordinated the S&OP process during mega campaign periods; negotiated vendor contracts to optimize delivery efficiency.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- COMMUNITY ENGAGEMENT & OTHER EXPERIENCE -->
+        <section class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200/80 shadow-sm print-card space-y-6">
+            <h2 class="text-xl font-bold text-slate-900 flex items-center gap-2 border-b border-slate-100 pb-3">
+                <span class="text-amber-700">&#129309;</span> Community Engagement & Other Experience
+            </h2>
+
+            <div class="space-y-3 pb-4 border-b border-slate-100">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+                    <h3 class="text-base font-bold text-slate-900">Personal Mentor for Students & Young Adults</h3>
+                    <span class="text-xs font-semibold text-slate-600 bg-slate-100 px-2.5 py-0.5 rounded-full w-fit">2022 – Present</span>
+                </div>
+                <p class="text-sm text-slate-600">Provide 1:1 and small-group mentorship in career orientation, self-development, and navigating early-career transitions for university students entering the job market.</p>
+            </div>
+
+            <div class="space-y-3">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+                    <h3 class="text-base font-bold text-slate-900">Fellowship Program Manager</h3>
+                    <span class="text-xs font-semibold text-slate-600 bg-slate-100 px-2.5 py-0.5 rounded-full w-fit">07/2017 – 03/2018 | HCMC</span>
+                </div>
+                <p class="text-sm font-semibold text-slate-700">SEO-Vietnam (Sponsors for Educational Opportunity)</p>
+                <ul class="list-disc list-outside ml-5 text-sm text-slate-600 space-y-1.5">
+                    <li>Designed a comprehensive 4-pillar fellowship program (Internship, Training, Career Talks, Mentorship) for 30 high-achieving fellows selected from 500+ applicants.</li>
+                    <li>Organized 5 career orientation workshops across top universities in HCMC; engaged 50+ senior industry experts as trainers and keynote speakers.</li>
+                    <li>Coordinated a 7-member operational team to plan timelines, execute events, and monitor fellow growth.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ARTS PRACTICE & PERFORMANCE EXPERIENCE -->
+        <section id="arts" class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200/80 shadow-sm print-card space-y-4">
+            <h2 class="text-xl font-bold text-slate-900 flex items-center gap-2 border-b border-slate-100 pb-3">
+                <span class="text-amber-700">&#127917;</span> Arts Practice & Performance Experience
+            </h2>
+
+            <div class="space-y-3 text-sm">
+                <div class="p-3.5 bg-slate-50 rounded-xl border border-slate-100">
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+                        <strong class="text-slate-900">Performing Artist – Inclusive Art Projects</strong>
+                        <div class="flex items-center gap-2">
+                            <a href="https://drive.google.com/drive/folders/16o78epLnySb914RA5TWKytWslhc6sQoN?usp=drive_link" target="_blank" rel="noopener noreferrer" class="no-print inline-flex items-center gap-1 text-xs font-semibold text-amber-700 hover:text-amber-800 bg-amber-50 hover:bg-amber-100 border border-amber-200 px-2.5 py-1 rounded-md transition-all whitespace-nowrap">
+                                <span>📷</span> View Pictures ↗
+                            </a>
+                            <span class="text-xs text-slate-500 font-semibold whitespace-nowrap">2024 & 2025</span>
+                        </div>
+                    </div>
+                    <p class="text-slate-700 font-medium">Goethe-Institut Hanoi</p>
+                    <p class="text-slate-600 mt-1">Performed as a movement artist in 2 inclusive art productions collaborating between professional movement artists and performers with disabilities.</p>
+                </div>
+
+                <div class="p-3.5 bg-slate-50 rounded-xl border border-slate-100">
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+                        <strong class="text-slate-900">Resident Artist – Atelier Residency Program</strong>
+                        <div class="flex items-center gap-2">
+                            <a href="https://drive.google.com/drive/folders/16o78epLnySb914RA5TWKytWslhc6sQoN?usp=drive_link" target="_blank" rel="noopener noreferrer" class="no-print inline-flex items-center gap-1 text-xs font-semibold text-amber-700 hover:text-amber-800 bg-amber-50 hover:bg-amber-100 border border-amber-200 px-2.5 py-1 rounded-md transition-all whitespace-nowrap">
+                                <span>📷</span> View Pictures ↗
+                            </a>
+                            <span class="text-xs text-slate-500 font-semibold whitespace-nowrap">2026</span>
+                        </div>
+                    </div>
+                    <p class="text-slate-700 font-medium">Improv Hub Hanoi</p>
+                    <p class="text-slate-600 mt-1">Performed in Improv Theater shows combining music, drama, and physical movement alongside international artists and the local Hanoi performance community.</p>
+                </div>
+
+                <div class="p-3.5 bg-slate-50 rounded-xl border border-slate-100">
+                    <div class="flex justify-between items-start gap-2 mb-1">
+                        <strong class="text-slate-900">Contact Improvisation (CI) & Embodiment Practitioner</strong>
+                        <span class="text-xs text-slate-500 font-semibold whitespace-nowrap">2022 – Present</span>
+                    </div>
+                    <p class="text-slate-600">Participated in the <strong class="text-slate-800">Thailand CI Festival (2023)</strong> and continuously trained with international masters; integrated body wisdom frameworks into coaching and facilitation practice.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- EDUCATION -->
+        <section id="education" class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200/80 shadow-sm print-card space-y-4">
+            <h2 class="text-xl font-bold text-slate-900 flex items-center gap-2 border-b border-slate-100 pb-3">
+                <span class="text-amber-700">&#127891;</span> Education
+            </h2>
+
+            <div class="space-y-4 text-sm">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 pb-3 border-b border-slate-100">
+                    <div>
+                        <h3 class="font-bold text-slate-900 text-base">Foreign Trade University (FTU)</h3>
+                        <p class="text-slate-700 font-medium">Bachelor in International Economics</p>
+                        <p class="text-xs text-slate-500 mt-0.5">GPA: 8.2/10 (3.36/4.0) | TOEFL iBT: 110</p>
+                    </div>
+                    <span class="text-xs text-slate-500 font-medium whitespace-nowrap">09/2010 – 12/2013 | Hanoi, Vietnam</span>
+                </div>
+
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+                    <div>
+                        <h3 class="font-bold text-slate-900 text-base">Colorado State University (CSU)</h3>
+                        <p class="text-slate-700 font-medium">Exchange Scholarship Student, Business Major</p>
+                    </div>
+                    <span class="text-xs text-slate-500 font-medium whitespace-nowrap">01/2014 – 06/2014 | USA</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- APPENDIX: PORTFOLIO DRIVE DIRECTORY -->
+        <section id="portfolio-drive" class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200/80 shadow-sm print-card space-y-4">
+            <h2 class="text-xl font-bold text-slate-900 flex items-center gap-2 border-b border-slate-100 pb-3">
+                <span class="text-amber-700">&#128193;</span> Appendix: Portfolio Drive Directory
+            </h2>
+            <p class="text-xs text-slate-500 italic">Click on any folder below to open the corresponding Google Drive portfolio materials:</p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+                <!-- Folder 1 -->
+                <a href="https://drive.google.com/drive/folders/1vYFiKMmBaYB8kDaqICHRhzF5QWti5NRO?usp=drive_link" target="_blank" rel="noopener noreferrer" class="p-3.5 bg-slate-50 hover:bg-amber-50/50 rounded-xl border border-slate-200/80 hover:border-amber-300 transition-all flex items-center justify-between group">
+                    <div class="flex items-center gap-3">
+                        <span class="text-2xl">📁</span>
+                        <div>
+                            <span class="font-bold text-slate-800 group-hover:text-amber-800 block">Folder 1: Toan Ven International</span>
+                            <span class="text-xs text-slate-600">Programs & Workshop Materials</span>
+                        </div>
+                    </div>
+                    <span class="no-print inline-flex items-center gap-1 text-xs font-semibold text-amber-700 bg-amber-50 group-hover:bg-amber-100 border border-amber-200 px-2.5 py-1 rounded-md transition-all whitespace-nowrap">
+                        <span>📷</span> View Pictures ↗
+                    </span>
+                </a>
+
+                <!-- Folder 2 -->
+                <a href="https://drive.google.com/drive/folders/19uiVtxGjiT9oYQVrk42Nb9x_MrpSkgs6?usp=drive_link" target="_blank" rel="noopener noreferrer" class="p-3.5 bg-slate-50 hover:bg-amber-50/50 rounded-xl border border-slate-200/80 hover:border-amber-300 transition-all flex items-center justify-between group">
+                    <div class="flex items-center gap-3">
+                        <span class="text-2xl">📁</span>
+                        <div>
+                            <span class="font-bold text-slate-800 group-hover:text-amber-800 block">Folder 2: SRHR Training Project</span>
+                            <span class="text-xs text-slate-600">BATIK Partnership across 6 Universities</span>
+                        </div>
+                    </div>
+                    <span class="no-print inline-flex items-center gap-1 text-xs font-semibold text-amber-700 bg-amber-50 group-hover:bg-amber-100 border border-amber-200 px-2.5 py-1 rounded-md transition-all whitespace-nowrap">
+                        <span>📷</span> View Pictures ↗
+                    </span>
+                </a>
+
+                <!-- Folder 3 -->
+                <a href="https://drive.google.com/drive/folders/1PVy_8L2o9MKCb2MuaSRRVotKlUbw6TAi?usp=drive_link" target="_blank" rel="noopener noreferrer" class="p-3.5 bg-slate-50 hover:bg-amber-50/50 rounded-xl border border-slate-200/80 hover:border-amber-300 transition-all flex items-center justify-between group">
+                    <div class="flex items-center gap-3">
+                        <span class="text-2xl">📁</span>
+                        <div>
+                            <span class="font-bold text-slate-800 group-hover:text-amber-800 block">Folder 3: Art Performances</span>
+                            <span class="text-xs text-slate-600">Inclusive Art (Goethe) & Improv Hub</span>
+                        </div>
+                    </div>
+                    <span class="no-print inline-flex items-center gap-1 text-xs font-semibold text-amber-700 bg-amber-50 group-hover:bg-amber-100 border border-amber-200 px-2.5 py-1 rounded-md transition-all whitespace-nowrap">
+                        <span>📷</span> View Pictures ↗
+                    </span>
+                </a>
+
+                <!-- Folder 4 -->
+                <a href="https://drive.google.com/drive/folders/1haTyfPAo0V2GHsYrjBsF7CmcA3-wgbdc?usp=drive_link" target="_blank" rel="noopener noreferrer" class="p-3.5 bg-slate-50 hover:bg-amber-50/50 rounded-xl border border-slate-200/80 hover:border-amber-300 transition-all flex items-center justify-between group">
+                    <div class="flex items-center gap-3">
+                        <span class="text-2xl">📁</span>
+                        <div>
+                            <span class="font-bold text-slate-800 group-hover:text-amber-800 block">Folder 4: Other Featured Activities</span>
+                            <span class="text-xs text-slate-600">Community & Mentorship Portfolio</span>
+                        </div>
+                    </div>
+                    <span class="no-print inline-flex items-center gap-1 text-xs font-semibold text-amber-700 bg-amber-50 group-hover:bg-amber-100 border border-amber-200 px-2.5 py-1 rounded-md transition-all whitespace-nowrap">
+                        <span>📷</span> View Pictures ↗
+                    </span>
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="no-print bg-slate-900 text-slate-400 text-xs py-6 text-center border-t border-slate-800 mt-12">
+        <p>© 2026 Hoang Bui Minh Phong. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
